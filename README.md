@@ -11,9 +11,10 @@
 	- ssh -T git@github.com
 6. Navigate to where the repo needs to be cloned
 7. Create a new directory for the repo with a README.md
-8. Create a new repository from GitHub
+8. Git init, and add the changes
+9. Create a new repository from GitHub
 	- Private, no README.md, no .gitignore
-9.Follow the repo push commands
+10.Follow the repo push commands
 	- git remote add origin git@github.com:CurseGlance/second_ssh_test_repo.git
 	- git branch -M main
 	- git push -u origin main
